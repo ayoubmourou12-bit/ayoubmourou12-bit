@@ -132,9 +132,7 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 ---
 
 ## 🤝 Let's Connect
-
-- 💼<img width="1200" height="1200" alt="linkedin" src="https://github.com/user-attachments/assets/c7f81fdd-c5a9-4d80-9c72-8d1baabdcdb6" />
-LinkedIn: [LinkedIn](www.linkedin.com/in/ayoub-mourou-654914375)
+- LinkedIn: [<img width="30" height="30" alt="linkedin" src="https://github.com/user-attachments/assets/c7f81fdd-c5a9-4d80-9c72-8d1baabdcdb6" />](www.linkedin.com/in/ayoub-mourou-654914375)
 - 📧 Email: [Email](ayoubmourou12@gmail.com)
 
 ---
