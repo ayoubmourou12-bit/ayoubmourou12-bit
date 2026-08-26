@@ -123,14 +123,6 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 
 ---
 
-## 📊 GitHub Stats
-
-![Ayoub's GitHub stats](https://github-readme-stats.vercel.app/api?username=ayoubmourou12-bit&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubmourou12-bit&layout=compact&theme=transparent)
-
----
-
 ## 🤝 Let's Connect
 <a href="https://www.linkedin.com/in/ayoub-mourou-654914375/">
   <img width="32" height="32" alt="LinkedIn" src="https://github.com/user-attachments/assets/c7f81fdd-c5a9-4d80-9c72-8d1baabdcdb6" />
