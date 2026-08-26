@@ -1,8 +1,8 @@
 # Hi, I'm Ayoub Mourou 👋
 
 🎓 **AI Engineering Student at ENSIAS**  
-🤖 **Aspiring AI / ML Engineer**  
-🏭 **Interested in Industrial AI & Predictive Maintenance**
+🤖 **Aspiring AI / ML Engineer / Data scientist**  
+
 
 I build intelligent systems that combine **Machine Learning, Deep Learning, NLP and Generative AI** to solve real-world problems.
 
@@ -22,7 +22,7 @@ I build intelligent systems that combine **Machine Learning, Deep Learning, NLP 
 ## 🛠️ Tech Stack
 
 ### 👨‍💻 Programming
-`Python` `SQL` `C/C++`
+`Python` `SQL` `C` `java`
 
 ### 🤖 Machine Learning
 `Scikit-learn` `XGBoost` `LightGBM`
@@ -59,7 +59,6 @@ The system combines:
 - 📚 Retrieval-Augmented Generation (RAG)
 - 🧩 LLM-assisted Root Cause Analysis
 - ⚡ FastAPI for model serving
-- 📊 MLOps for reproducibility and deployment
 - 🦞 OpenClaw for AI-assisted interaction
 
 > Combining data-driven models with domain knowledge to build practical AI systems for industrial maintenance.
@@ -75,7 +74,7 @@ AI-powered Root Cause Analysis and Predictive Maintenance for industrial equipme
 **Technologies:**  
 `Python` `Machine Learning` `NLP` `FAISS` `RAG` `FastAPI` `LLMs`
 
-🔗 [View Repository](YOUR_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/ayoubmourou12-bit/AI-maintenance-RCA-agent-for-phosphate-plant)
 
 ---
 
@@ -86,7 +85,7 @@ Machine Learning project focused on reproducibility, experiment tracking and mod
 **Technologies:**  
 `Python` `Scikit-learn` `XGBoost` `MLflow` `DVC` `Docker`
 
-🔗 [View Repository](YOUR_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/ayoubmourou12-bit/pfa_readmission_ml#)
 
 ---
 
@@ -97,7 +96,7 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 **Technologies:**  
 `Python` `Knowledge Graphs` `NLP`
 
-🔗 [View Repository](YOUR_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/ayoubmourou12-bit/biomedical_knowledge_graph)
 
 ---
 
@@ -107,9 +106,7 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 - Transformers & LLMs
 - Knowledge Distillation
 - Retrieval-Augmented Generation
-- MLOps & Model Deployment
 - AI Agents
-- Industrial AI
 
 ---
 
@@ -122,8 +119,7 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 `RAG`  
 `MLOps`  
 `AI Agents`  
-`Industrial AI`  
-`Predictive Maintenance`
+
 
 ---
 
@@ -137,9 +133,9 @@ Exploring knowledge representation and graph-based approaches for biomedical dat
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: [LinkedIn](www.linkedin.com/in/ayoub-mourou-654914375)
+- 💼<img width="1200" height="1200" alt="linkedin" src="https://github.com/user-attachments/assets/c7f81fdd-c5a9-4d80-9c72-8d1baabdcdb6" />
+LinkedIn: [LinkedIn](www.linkedin.com/in/ayoub-mourou-654914375)
 - 📧 Email: [Email](ayoubmourou12@gmail.com)
-## - 🌐 Portfolio: [Portfolio](YOUR_PORTFOLIO_URL)
 
 ---
 
